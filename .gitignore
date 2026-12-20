@@ -17,3 +17,6 @@ lerna-debug.log*
 .vscode/*
 !.vscode/extensions.json
 *.zip
+
+# Local Netlify CLI project link
+.netlify/
